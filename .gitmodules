@@ -1,0 +1,3 @@
+[submodule "multisig-wallet/lib/forge-std"]
+	path = multisig-wallet/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std.git
