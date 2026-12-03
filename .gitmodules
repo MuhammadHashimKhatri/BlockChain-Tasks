@@ -7,3 +7,9 @@
 [submodule "eip712-practice/lib/forge-std"]
 	path = eip712-practice/lib/forge-std
 	url = https://github.com/foundry-rs/forge-std.git
+[submodule "eip3009-practice/lib/forge-std"]
+	path = eip3009-practice/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std.git
+[submodule "eip3009-practice/lib/openzeppelin-contracts"]
+	path = eip3009-practice/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts.git
